@@ -1,2 +1,27 @@
-# skill-log-file-analyzer-that-parses-structured-29e0g0125
-Generate a structured implementation brief for: A log file analyzer that parses structured and unstructured log files to extract
+# log-file-analyzer-that-parses-structured-29e0g0125
+
+Quickstart:
+
+```bash
+./scripts/run.sh --mode brief
+```
+
+Expected output starts with:
+
+```text
+## Idea Summary
+```
+
+Failure example:
+
+```bash
+./scripts/run.sh --mode invalid
+```
+
+Expected error:
+
+```text
+Invalid mode: invalid
+```
+
+See `tests/cases.md` and `examples/quickstart.md`.
